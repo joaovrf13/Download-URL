@@ -50,19 +50,20 @@ DownloadUrl
 
 ---
 
-## 🚀 Como Executar o Projeto
+🚀 Como Executar o Projeto
+1️⃣ Clonar o repositório
 
-### 1️⃣ Clonar o repositório
 ```bash
-
 git clone https://github.com/seu-usuario/DownloadUrl.git
+´´´
+
 2️⃣ Abrir no Visual Studio
 
 Abra o arquivo .sln
 
 Restaure os pacotes NuGet (se necessário)
 
-3️⃣ Executar
+3️⃣ Executar a aplicação
 
 Pressione F5
 
@@ -73,42 +74,28 @@ Selecione a pasta de destino
 Clique em Download
 
 🧠 Funcionamento do Sistema
-🔹 Seleção da Pasta
+📂 Seleção da Pasta
 
 O usuário escolhe a pasta onde o arquivo será salvo através de um FolderBrowserDialog.
 
-🔹 Download
+📥 Download
 
-O nome do arquivo é obtido pela URL
+O nome do arquivo é extraído da URL
 
 O download é iniciado utilizando a biblioteca AltoHttp
 
-Eventos são usados para acompanhar progresso e finalização
+Eventos acompanham o progresso e a conclusão
 
-🔹 Progresso em Tempo Real
-
-O sistema atualiza:
+📊 Progresso em Tempo Real
 
 Barra de progresso
 
 Percentual do download
 
-Tamanho já recebido
+Tamanho baixado (MB)
 
-Velocidade de download
+Velocidade de download (MB/s)
 
-🔹 Finalização
+✅ Finalização
 
-Ao concluir o download, o status é atualizado para “Download terminado”.
-
-⚠️ Tratamento de Erros
-
-URL inválida
-
-Pasta de destino não selecionada
-
-Problemas de conexão
-
-Exceções gerais
-
-Todos os erros são exibidos ao usuário via MessageBox.
+Ao concluir o download, o sistema exibe a mensagem “Download terminado”.
