@@ -8,7 +8,8 @@ Projeto criado com foco em **aprendizado prático de .NET**, uso de **biblioteca
 
 ## 🖼️ Preview da Interface
 
-![Interface do sistema](./preview.png)
+<img width="589" height="413" alt="image" src="https://github.com/user-attachments/assets/856341bb-e899-42ff-b912-032b0ab8e86d" />
+
 
 > Interface simples e objetiva, focada na experiência do usuário.
 
@@ -55,7 +56,7 @@ DownloadUrl
 
 ```bash
 git clone https://github.com/seu-usuario/DownloadUrl.git
-´´´
+```
 
 2️⃣ Abrir no Visual Studio
 
